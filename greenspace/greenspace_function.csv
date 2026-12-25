@@ -1,0 +1,11 @@
+function_id,name,counts_as_park
+1,Allotments Or Community Growing Spaces,False
+2,Bowling Green,False
+3,Cemetery,False
+4,Golf Course,False
+5,Other Sports Facility,False
+6,Play Space,False
+7,Playing Field,True
+8,Public Park Or Garden,True
+9,Religious Grounds,False
+10,Tennis Court,False
